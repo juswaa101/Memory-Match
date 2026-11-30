@@ -205,7 +205,7 @@ onBeforeUnmount(() => {
                 </span>
 
                 <span v-else class="text-xl text-white sm:text-2xl md:text-3xl">
-                    ?
+                    {{ tile.position + 1 }}
                 </span>
             </button>
         </div>
